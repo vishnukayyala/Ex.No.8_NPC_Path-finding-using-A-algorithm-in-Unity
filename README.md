@@ -136,7 +136,7 @@ Check the following
 2. Neighbors set manually via Inspector
 3. WaypointGraph script on a manager
 4. AICharacter assigned a start and goal
-### Output:
+## Output:
 
 <img width="1536" height="771" alt="WhatsApp Image 2026-08-08 at 13 17 50" src="https://github.com/user-attachments/assets/c09e80e6-82d6-475a-8c95-a5172cabc364" />
 
@@ -149,5 +149,5 @@ Check the following
 
 
 
-### Result:
+## Result:
 Thus the pathfinding algorithm was sucessfully implemented.
